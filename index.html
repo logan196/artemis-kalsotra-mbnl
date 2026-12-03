@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Artemis Biolabs | MBNL rescue reanalysis for Auinash Kalsotra</title>
+<link rel="icon" href="assets/artemis_icon.png"><link rel="stylesheet" href="style.css"></head><body>
+<div id="lock">
+ <div class="logos"><img src="assets/artemis_logo.png" alt="Artemis Biolabs"><span class="x">&times;</span><span class="labl"><img src="assets/lab_logo.png" alt="University of Illinois Urbana-Champaign"></span></div>
+ <h2>A reanalysis of public DM1 heart data, prepared for Auinash Kalsotra</h2>
+ <p>Department of Biochemistry, University of Illinois Urbana-Champaign &middot; Artemis Biolabs &middot; 2 December 2026</p>
+ <button id="enter">Enter portal</button>
+</div>
+<nav><div class="wrap"><img src="assets/artemis_logo.png" alt="Artemis Biolabs">
+ <a href="#connect">Your question</a><a href="#splicing">Splicing</a><a href="#genes">Residual genes</a><a href="#dose">Dose</a><a href="#report">Report</a>
+ <span class="sp"></span></div></nav>
+<header class="hero"><div class="wrap">
+ <div class="hbrand"><img src="assets/artemis_logo.png" alt="Artemis Biolabs"><span class="x">&times;</span><span class="labl"><img src="assets/lab_logo.png" alt="University of Illinois Urbana-Champaign"></span></div>
+ <div class="kick">Auinash Kalsotra &middot; University of Illinois Urbana-Champaign</div>
+ <h1>How completely MBNL restoration rescues the mitochondrial-fission splicing program</h1>
+ <p class="lede">An independent reanalysis of the public DM1 mouse heart data in Hu et al., <i>J Clin Invest</i> 2025 (GSE283998). AAV9-MBNL rescues cardiac splicing part way and then plateaus. This portal traces that ceiling across splicing, gene expression and deliverable dose, and connects it to your 2025 Circulation: Genomic and Precision Medicine study on Dnm1l mis-splicing and cardiac bioenergetics in DM1.</p>
+ <div class="meta">Prepared for Auinash Kalsotra, Department of Biochemistry, University of Illinois Urbana-Champaign<br>By Artemis Biolabs, 2 December 2026 &middot; public data only</div>
+ <div class="stats">
+  <div class="stat"><div class="n">1,579</div><div class="l">candidate cassette exons tested with TOST equivalence in all three AAV9 arms</div></div>
+  <div class="stat"><div class="n">11 / 0</div><div class="l">nominally refractory exons / exons surviving Benjamini-Hochberg correction</div></div>
+  <div class="stat"><div class="n">1.12&times;</div><div class="l">largest fold at the mouse <i>Mbnl</i> locus in the deposited matrix (<i>p</i> &gt; 0.07)</div></div>
+  <div class="stat"><div class="n">31</div><div class="l">CI-guarded refractory genes in atria at expression level (0 in ventricle)</div></div>
+ </div>
+</div></header>
+<section id="connect" class="alt"><div class="wrap">
+ <h2>Connection to your 2025 Circulation: Genomic and Precision Medicine study on Dnm1l mis-splicing and cardiac bioenergetics in DM1</h2>
+ <div class="quote">&ldquo;we hypothesized that MBNL replacement might also rescue the Mff and Dnm1l splicing defects in DM1-afflicted hearts. Our analysis of the published RNA-seq datasets from this study revealed that MBNL1 overexpression reverses the aberrant inclusion of Dnm1l exon 15 and 16, as well as skipping of Mff exon 6&rdquo;<span class="src">Adesanya, Nabie, Betancourt and Kalsotra, Circ Genom Precis Med 2025 (PMCID PMC12820943, DOI 10.1161/CIRCGEN.125.005492) &middot; Discussion</span></div>
+ <p class="body">Your study nominates <i>Mff</i> and <i>Dnm1l</i> mis-splicing as pathogenic drivers of cardiac bioenergetic failure, and reports from the same Hu et al. data that MBNL1 overexpression reverses them. This reanalysis quantifies how completely. In ventricle the reversal is substantial: under MBNL1 the <i>Mff</i> exon 6 rescue index averages 0.85 and the <i>Dnm1l</i> exons 0.31 to 0.49. In atria the same exons stop short, averaging 0.54 at <i>Mff</i> exon 6 and 0.38 to 0.45 at the <i>Dnm1l</i> exons under MBNL1, and a second <i>Mff</i> cassette exon (75 bp) is among the eleven events that read as nominally refractory to AAV9-MBNL, with a rescue index of 0.22 in atria. Across both chambers MBNL2 alone moves these exons least, which matches your finding that MBNL1 carries the rescue. None of the residual atrial shortfall survives genome-wide multiple-testing correction, so it is a lead rather than a result, but the mitochondrial-fission program is exactly where MBNL restoration is most incomplete.</p>
+ <figure><img src="assets/lab_fig.png" alt="Lab-specific reanalysis figure">
+  <div class="cap"><b>The mitochondrial-fission exons are rescued by MBNL1, not MBNL2, and only partly in atria.</b> Rescue index by arm and chamber for the <i>Mff</i> and <i>Dnm1l</i> cassette exons your study nominates (<i>Mff</i> exon 6, 159 bp; a second <i>Mff</i> cassette exon, 75 bp; <i>Dnm1l</i> exons 15 and 16). Green is CUG withdrawal; the blues and pink are the AAV9-MBNL arms. MBNL2 alone moves these exons least, consistent with your observation that MBNL1 carries the rescue. Events left of the dashed line stay below half rescue. In atria every one of these exons falls short of full rescue, and the 75 bp <i>Mff</i> cassette exon is among the eleven events that read as nominally refractory.</div></figure>
+ <p class="body" style="margin-top:14px">As a proposed next step, the atrial shortfall at <i>Mff</i> and <i>Dnm1l</i> can be paired with your bioenergetic and ASO redirection assays, to ask whether the exons that MBNL restoration leaves uncorrected in atria are the ones that keep OCR and ATP depressed. A cheap first pass cross-checks the eleven nominal refractory exons against your eCLIP-defined MBNL1 binding sites, to see whether the residual <i>Mff</i> exon is motif-poor or simply dose-limited.</p>
+</div></section>
+<section id="splicing"><div class="wrap">
+ <h2>No cassette exon shows FDR-supported non-response to MBNL</h2>
+ <p class="body">1,579 disease-altered, withdrawal-rescued cassette exons were tested with two one-sided tests against a 0.05-PSI margin in all three AAV9 arms. Eleven look nominally refractory; none survives Benjamini-Hochberg correction. On the skipped-exon tables, incomplete rescue is not yet shown to require biology beyond MBNL loss.</p>
+ <figure><img src="assets/splicing.png" alt="Cassette-exon rescue landscape">
+  <div class="cap">Disease-altered, withdrawal-rescued cassette exons ranked by the best AAV9 arm. The eleven nominal refractory events are highlighted; none clears genome-wide correction. Drawn in R (ggplot2) from the published rMATS skipped-exon tables.</div></figure>
+</div></section>
+<section id="genes" class="alt"><div class="wrap">
+ <h2>Gene-level rescue plateaus lower in atria than ventricle</h2>
+ <figure><img src="assets/chamber.png" alt="Gene-level rescue by chamber">
+  <div class="cap">Gene-level rescue index by chamber and arm. Median rescue is 0.37 in atria and 0.60 in ventricle under the best MBNL arm, against a withdrawal ceiling near 1.0. Drawn in R from GEO GSE283998.</div></figure>
+</div></section>
+<section id="dose"><div class="wrap">
+ <h2>Effective MBNL dose is not readable from the deposited matrix</h2>
+ <p class="body">The vectors carry tagged human MBNL1 and MBNL2 cDNA, but the deposited gene-count matrix was quantified against mm10 only. The transgenes are absent as gene rows, and the mouse <i>Mbnl</i> loci move at most 1.12-fold. Insufficient delivery can be neither supported nor excluded from this matrix. Construct sequences plus the raw FASTQ already on GEO would make per-animal dose measurable.</p>
+ <figure><img src="assets/dose.png" alt="MBNL dose visibility">
+  <div class="cap">Published Western-blot MBNL fold (1.7 to 3.9-fold) versus RNA-seq fold at the homologous mouse locus (at most 1.12-fold). Drawn in R from GSE283998 and the published Western values.</div></figure>
+</div></section>
+<section id="report" class="alt"><div class="wrap">
+ <h2>Full reanalysis report</h2>
+ <p class="body">The 12-page reanalysis report, with every figure traced to a result table and the five proposed follow-up analyses, is prepared for Auinash Kalsotra. Public data only.</p>
+ <a class="btn" href="report.pdf">Open the PDF report</a>
+</div></section>
+<footer><div class="wrap"><img src="assets/artemis_icon.png" alt="">
+ <span>Artemis Biolabs &middot; Auinash Kalsotra, University of Illinois Urbana-Champaign &middot; 2 December 2026</span>
+ <span style="margin-left:auto">Public data only. JCI figures: Hu et al. 2025, CC BY 4.0.</span></div></footer>
+<script src="app.js"></script><script>if(location.search.indexOf("open")>-1){var l=document.getElementById("lock");if(l)l.remove()}</script></body></html>

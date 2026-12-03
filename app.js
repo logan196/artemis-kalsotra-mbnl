@@ -1,0 +1,1 @@
+document.getElementById('enter').addEventListener('click',function(){document.getElementById('lock').classList.add('gone')});
